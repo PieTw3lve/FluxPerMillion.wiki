@@ -1,4 +1,4 @@
-## Flux Points
+## Flux
 
 ## Eco-Friendly Actions
 
