@@ -1,16 +1,7 @@
 # Overview
 
-## Getting Started
-- Installation
-- Configuration
-- Dependencies
+[Getting Started](https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started)
 
-## Commands and Permissions
-- Commands
-- Permissions
+[Commands and Permissions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions)
 
-## Game Mechanics
-- Flux Points
-- Eco-Friendly Actions
-- Polluting Actions
-- Environmental Events
+[Game Mechanics](https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions)
