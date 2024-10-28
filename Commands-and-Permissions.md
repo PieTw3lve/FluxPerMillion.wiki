@@ -1,3 +1,3 @@
-## Commands
+## Command List
 
 ## Permissions
