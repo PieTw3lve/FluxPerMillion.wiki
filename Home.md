@@ -1,9 +1,8 @@
-## Welcome to the FluxPerMillion wiki!
-
-**FluxPerMillion** is a Minecraft plugin designed to promote eco-conscious gameplay by rewarding sustainable in-game actions and discouraging activities harmful to the environment. Through a Flux Points system, players interact with the environment in meaningful ways that reflect real-world ecological impact.
+## Welcome to the FluxPerMillion Wiki!
+**FluxPerMillion** is a Minecraft plugin designed to promote eco-conscious gameplay by rewarding eco-friendly actions and discouraging activities that harm the environment. Through a Flux point system, players engage with the environment in ways that reflect real-world ecological impact.
 
 ## Getting Started
 Explore our documentation to learn about installation, configuration, commands, and gameplay mechanics to maximize your experience with FluxPerMillion.
 
 ## License
-This project is licensed under the MIT License. See the [LICENSE](https://github.com/PieTw3lve/FluxPerMillion/blob/main/LICENSE) file for more details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/PieTw3lve/FluxPerMillion/blob/main/LICENSE) for more details.
