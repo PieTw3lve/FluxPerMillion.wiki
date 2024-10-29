@@ -1,5 +1,5 @@
 ## Flux
-Flux is a core mechanic in FluxPerMillion that tracks the environmental impact of players’ actions. Each player’s Flux value rises with polluting activities and falls with eco-friendly ones. The server's overall environmental health reflects the total Flux values of all players. Effectively managing Flux is essential to maintaining a sustainable game environment.
+Flux is a core mechanic in **FluxPerMillion** that tracks the environmental impact of players’ actions. Each player’s Flux value rises with polluting activities and falls with eco-friendly ones. The server's overall environmental health reflects the total Flux values of all players. Effectively managing Flux is essential to maintaining a sustainable game environment.
 
 ## Eco-Friendly Actions 🌲
 Eco-Friendly actions reduce a player’s Flux and have a positive impact on the environment.
