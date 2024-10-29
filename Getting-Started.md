@@ -9,7 +9,7 @@
 - Reload or restart the plugin to apply configuration changes.
 
 <details>
-<summary> Config.yml </summary>
+<summary> Default <code>config.yml</code> </summary>
 
 ``` yml
 # FluxPerMillion Configuration File
