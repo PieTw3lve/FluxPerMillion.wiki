@@ -1,29 +1,15 @@
 # Overview
 
-[Home](https://github.com/PieTw3lve/FluxPerMillion/wiki)
-<details open>
-<summary> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started">Getting Started</a> </summary>
-<ul>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started#installation">Installation</a> </li>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started#configuration">Configuration</a> </li>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started#dependencies">Dependencies</a> </li>
-</ul>
-</details>
-
-<details open>
-<summary> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions">Commands and Permissions</a> </summary>
-<ul>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions#command-list">Command List</a> </li>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions#permissions">Permissions</a> </li>
-</ul>
-</details>
-
-<details open>
-<summary> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics">Game Mechanics</a> </summary>
-<ul>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#flux">Flux</a> </h4> </li>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#eco-friendly-actions">Eco-Friendly Actions</a> </li>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#polluting-actions">Polluting Actions</a> </li>
-  <li> <a href="https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#environmental-events">Environmental Events</a> </li>
-</ul>
-</details>
+- ### [Home](https://github.com/PieTw3lve/FluxPerMillion/wiki)
+- ### [Getting Started](https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started)
+  - ### [Installation](https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started#installation)
+  - ### [Configuration](https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started#configuration)
+  - ### [Dependencies](https://github.com/PieTw3lve/FluxPerMillion/wiki/Getting-Started#dependencies)
+- ### [Commands and Permissions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions)
+  - ### [Command List](https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions#command-list)
+  - ### [Permissions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Commands-and-Permissions#permissions)
+- ### [Game Mechanics](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics)
+  - ### [Flux](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#flux)
+  - ### [Eco-Friendly Actions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#eco-friendly-actions)
+  - ### [Polluting Actions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#polluting-actions)
+  - ### [Environmental Events](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#environmental-events)
