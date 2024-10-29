@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page helps server admins everything they need to get started with setup and customization!
-
 ## Installation
 1. **Download** the latest version of FluxPerMillion from the [Releases](https://github.com/PieTw3lve/FluxPerMillion/releases) page.
 2. **Place** the `.jar` file into the `plugins` folder of your Minecraft server.
