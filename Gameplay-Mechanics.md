@@ -6,10 +6,10 @@ Eco-Friendly actions reduce a player’s Flux and have a positive impact on the 
 - Breaking Campfires
 - Breaking Torches
 - Growing Crops
-- Growing Grass
+- Growing Trees
 - Loading Compost Bins
-- Planting and Growing Trees
 - Protecting Animal Populations
+- Spreading Grass
 
 ## Polluting Actions ☢️
 Polluting actions increase a player’s Flux and have a negative impact on the environment.
