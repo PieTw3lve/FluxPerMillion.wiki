@@ -32,12 +32,29 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 ### Minecarts
 <details>
 <summary> Surge Boost </summary>
-Right-clicking on coal while riding in a minecart grants a temporary speed boost.
+<h5> Right-clicking on coal while riding in a minecart grants a temporary speed boost. </h5>
 </details>
 <details>
 <summary> Overclock </summary>
-Right-clicking a coal block while in a minecart activates the overclock effect, which temporarily increases the minecart's maximum speed.
+<h5> Right-clicking a coal block while in a minecart activates the overclock effect, which temporarily increases the minecart's maximum speed. </h5>
 </details>
 
 ## Environmental Events
-Environmental events occur when Flux levels reach certain thresholds. High Flux levels may trigger Deadly Disasters or impose debuffs, presenting challenges for players. Conversely, low Flux levels can reward players with bonuses for their eco-friendly actions.
+Environmental events occur when Flux levels reach certain thresholds. High Flux levels may trigger disasters or impose debuffs, presenting challenges for players. Conversely, low Flux levels can reward players with bonuses for their eco-friendly actions.
+
+### Example Disasters
+<details>
+<summary> Blizzard </summary>
+<h5> Freezing cold storms that will literally freeze mobs and players in solid ice, mobs can be thawed out after the storm, you will need a fire to keep warm. </h5>
+<p> <img src="https://github.com/PieTw3lve/FluxPerMillion/blob/main/docs/img/deadlydisasters/blizzard.gif" width="500"> </p>
+</details>
+<details>
+<summary> Lava Geysers </summary>
+<h5> A burst of lava launches you through the pits of the nether burning to the touch. </h5>
+<p> <img src="https://github.com/PieTw3lve/FluxPerMillion/blob/main/docs/img/deadlydisasters/lava_geysers.gif" width="500"> </p>
+</details>
+<details>
+<summary> Tornado </summary>
+<h5> Wind rapidly spins pulling blocks and all entities around in this cyclone throwing them far and high in the sky. </h5>
+<p> <img src="https://github.com/PieTw3lve/FluxPerMillion/blob/main/docs/img/deadlydisasters/tornado.gif" width="500"> </p>
+</details>
