@@ -1,6 +1,6 @@
 ## [Deadly Disasters](https://www.spigotmc.org/resources/deadly-disasters.90806/)
 > [!Important]
-> Disable natural disaster spawning in all dimensions via the Deadly Disasters plugin config!
+> Disable natural disaster spawning in all dimensions via the Deadly Disasters config!
 
 This plugin has a soft dependency on Deadly Disasters, allowing disasters to be triggered based on the Flux level.
 
