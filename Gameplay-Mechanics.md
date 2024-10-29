@@ -40,7 +40,7 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 </details>
 
 ## Environmental Events
-Environmental events occur when Flux levels reach certain thresholds. High Flux levels may trigger disasters or impose debuffs, presenting challenges for players. Conversely, low Flux levels can reward players with bonuses for their eco-friendly actions.
+Environmental events occur when Flux levels reach certain thresholds. High Flux levels may trigger disasters or impose debuffs. Conversely, low Flux levels can reward players with bonuses for their eco-friendly actions.
 
 ### Example Disasters
 <details>
