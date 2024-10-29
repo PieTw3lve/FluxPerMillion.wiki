@@ -28,7 +28,7 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Surge Boosting Minecarts
 - Using Flint and Steel
 
-## Custom Mechanics
+## Custom Mechanics 🛠️
 ### Minecarts
 <details>
 <summary> Surge Boost </summary>
