@@ -347,7 +347,3 @@ messages:
 ```
 
 </details>
-
-## Dependencies
-- [Deadly Disasters](https://www.spigotmc.org/resources/deadly-disasters.90806/) (_Optional_): Integrates environmental disasters triggered by Flux levels.
-- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (_Optional_): Allows Flux values to be displayed within other plugin UIs.
