@@ -25,7 +25,19 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Overpopulation of Animals
 - Placing Campfires
 - Placing Torches
+- Surge Boosting Minecarts
 - Using Flint and Steel
+
+## Custom Mechanics
+### Minecarts
+<details>
+<summary> Surge Boost </summary>
+Right-clicking on coal while riding in a minecart grants a temporary speed boost.
+</details>
+<details>
+<summary> Overclock </summary>
+Right-clicking a coal block while in a minecart activates the overclock effect, which temporarily increases the minecart's maximum speed.
+</details>
 
 ## Environmental Events
 Environmental events occur when Flux levels reach certain thresholds. High Flux levels may trigger Deadly Disasters or impose debuffs, presenting challenges for players. Conversely, low Flux levels can reward players with bonuses for their eco-friendly actions.
