@@ -14,5 +14,5 @@
   - ### [Custom Mechanics](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#custom-mechanics-%EF%B8%8F)
   - ### [Environmental Events](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#environmental-events)
 - ### [Dependencies](https://github.com/PieTw3lve/FluxPerMillion/wiki/Dependencies)
-  - [Deadly Disasters](https://github.com/PieTw3lve/FluxPerMillion/wiki/Dependencies#deadly-disasters)
-  - [PlaceholderAPI](https://github.com/PieTw3lve/FluxPerMillion/wiki/Dependencies#placeholderapi)
+  - ### [Deadly Disasters](https://github.com/PieTw3lve/FluxPerMillion/wiki/Dependencies#deadly-disasters)
+  - ### [PlaceholderAPI](https://github.com/PieTw3lve/FluxPerMillion/wiki/Dependencies#placeholderapi)
