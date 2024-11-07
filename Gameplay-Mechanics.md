@@ -14,10 +14,12 @@ Eco-Friendly actions reduce a player’s Flux and have a positive impact on the 
 ## Polluting Actions ☢️
 Polluting actions increase a player’s Flux and have a negative impact on the environment.
 - Boosting with Elytra
+- Brewing Potions
 - Burning Blocks
 - Burning Fuel
 - Cutting Down Trees
 - Excessive Fishing
+- Explosions
 - Launching Fireworks
 - Leaving Items On The Ground
 - Mining Coal
@@ -26,6 +28,7 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Placing Campfires
 - Placing Torches
 - Surge Boosting Minecarts
+- Throwing Splash or Lingering Potions
 - Using Flint and Steel
 
 ## Custom Mechanics 🛠️
