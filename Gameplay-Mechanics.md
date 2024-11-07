@@ -28,7 +28,7 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Placing Campfires
 - Placing Torches
 - Surge Boosting Minecarts
-- Throwing Splash or Lingering Potions
+- Throwing Splash, Lingering Potions, or Bottle o' Enchanting
 - Using Flint and Steel
 
 ## Custom Mechanics 🛠️
