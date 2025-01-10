@@ -11,6 +11,7 @@
   - ### [Flux](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#flux)
   - ### [Eco-Friendly Actions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#eco-friendly-actions-)
   - ### [Polluting Actions](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#polluting-actions-%EF%B8%8F)
+  - ### [Smelting](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#smelting-)
   - ### [Custom Mechanics](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#custom-mechanics-%EF%B8%8F)
   - ### [Environmental Events](https://github.com/PieTw3lve/FluxPerMillion/wiki/Gameplay-Mechanics#environmental-events)
 - ### [Dependencies](https://github.com/PieTw3lve/FluxPerMillion/wiki/Dependencies)
