@@ -1,7 +1,7 @@
 ## Flux
 Flux is a core mechanic in **FluxPerMillion** that tracks the environmental impact of players’ actions. A player’s Flux value rises with polluting activities and falls with eco-friendly ones. The server's overall environmental health reflects the total Flux values of all players. Effectively managing Flux is essential to maintaining a sustainable game environment.
 
-## Eco-Friendly Actions 🌲
+## 🌲 Eco-Friendly Actions
 Eco-Friendly actions reduce a player’s Flux and have a positive impact on the environment.
 - Breaking Campfires
 - Breaking Torches
@@ -11,7 +11,7 @@ Eco-Friendly actions reduce a player’s Flux and have a positive impact on the 
 - Populating Endangered Animals
 - Spreading Grass
 
-## Polluting Actions ☢️
+## ☢️ Polluting Actions
 Polluting actions increase a player’s Flux and have a negative impact on the environment.
 - Boosting with Elytra
 - Brewing Potions
@@ -31,7 +31,7 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Throwing Splash, Lingering Potions, or Bottle o' Enchanting
 - Using Flint and Steel
 
-## Smelting 🔥
+## 🧱 Smelting
 This table lists the multipliers for different materials when used as fuel in a furnace. Any item not included in the table below has a default multiplier value of 100%.
 | Material              | Multiplier | Material              | Multiplier |
 | --------------------- | ---------- | --------------------- | ---------- |
@@ -56,7 +56,7 @@ This table lists the multipliers for different materials when used as fuel in a 
 | Mangrove Propagule    | 80%        | Charcoal              | 80%        |
 | Coal                  | 250%       | Coal Block            | 250%       |
 
-## Custom Mechanics 🛠️
+## 🛠️ Custom Mechanics
 ### Minecarts
 <details>
 <summary> Surge Boost </summary>
@@ -67,7 +67,7 @@ This table lists the multipliers for different materials when used as fuel in a 
 <h5> Right-clicking a coal block while in a minecart activates the overclock effect, which temporarily increases the minecart's maximum speed. </h5>
 </details>
 
-## Environmental Events
+## 🌪️ Environmental Events
 Environmental events occur when Flux levels reach certain thresholds. High Flux levels may trigger disasters or impose debuffs. Conversely, low Flux levels can reward players with bonuses for their eco-friendly actions.
 
 ### Example Disasters
