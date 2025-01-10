@@ -15,13 +15,14 @@
 # FluxPerMillion Configuration File
 
 debug:
-  version: 1.1.1 # Do not modify this value.
+  version: 1.1.2 # Do not modify this value.
   language: 'en'
   messages: false
   tree_feller: false
 worlds:
-  # Worlds that are listed here will be affected by environmental actions (Case-sensitive).
+  # Worlds that are listed here will be affected by environmental actions and effects.
   # Deadly Disasters will still affect all worlds regardless of this list (May change in the future).
+  # It is recommended to add only the overworld dimensions.
   whitelist:
     - 'world'
 farming:
@@ -62,7 +63,7 @@ flux_points:
   explosion: 3.0
   firework_launch: 0.25
   flint_and_steel_use: 0.25
-  fuel_burn: 0.25 # Multiply by burn time
+  fuel_burn: 0.25 # Multiply by burn time and material weight
   grass_growth: -0.05
   over_fish: 0.25
   minecart_boost: 0.25
