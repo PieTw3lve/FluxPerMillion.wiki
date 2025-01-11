@@ -32,29 +32,29 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Using Flint and Steel
 
 ## 🧱 Smelting
-This table lists the multipliers for different materials when used as fuel in a furnace. Any item not included in the table below has a default multiplier value of 100%.
-| Material              | Multiplier | Material              | Multiplier |
-| --------------------- | ---------- | --------------------- | ---------- |
-| Blaze Rod             | 10%        | Lava Bucket           | 40%        |
-| Bamboo                | 80%        | Dried Kelp Block      | 80%        |
-| Oak Log               | 80%        | Stripped Oak Log      | 80%        |
-| Oak Wood              | 80%        | Oak Sapling           | 80%        |
-| Spruce Log            | 80%        | Stripped Spruce Log   | 80%        |
-| Spruce Wood           | 80%        | Spruce Sapling        | 80%        |
-| Birch Log             | 80%        | Stripped Birch Log    | 80%        |
-| Birch Wood            | 80%        | Birch Sapling         | 80%        |
-| Jungle Log            | 80%        | Stripped Jungle Log   | 80%        |
-| Jungle Wood           | 80%        | Jungle Sapling        | 80%        |
-| Acacia Log            | 80%        | Stripped Acacia Log   | 80%        |
-| Acacia Wood           | 80%        | Acacia Sapling        | 80%        |
-| Dark Oak Log          | 80%        | Stripped Dark Oak Log | 80%        |
-| Dark Oak Wood         | 80%        | Dark Oak Sapling      | 80%        |
-| Cherry Log            | 80%        | Stripped Cherry Log   | 80%        |
-| Cherry Wood           | 80%        | Cherry Sapling        | 80%        |
-| Mangrove Log          | 80%        | Stripped Mangrove Log | 80%        |
-| Mangrove Wood         | 80%        | Mangrove Roots        | 80%        |
-| Mangrove Propagule    | 80%        | Charcoal              | 80%        |
-| Coal                  | 250%       | Coal Block            | 250%       |
+This table lists the emission rates for various materials when used as fuel in a furnace. The emission represents the percentage of undesirable Flux generated compared to the base value. Lower percentages are better, as they indicate less Flux is emitted. Any item not included in the table below has a default Flux Emission value of **100%**.
+| Material           | Flux Emission | Material              | Flux Emission |
+| ------------------ | ------------- | --------------------- | ------------- |
+| Blaze Rod          | 10%           | Lava Bucket           | 40%           |
+| Bamboo             | 80%           | Dried Kelp Block      | 80%           |
+| Oak Log            | 80%           | Stripped Oak Log      | 80%           |
+| Oak Wood           | 80%           | Oak Sapling           | 80%           |
+| Spruce Log         | 80%           | Stripped Spruce Log   | 80%           |
+| Spruce Wood        | 80%           | Spruce Sapling        | 80%           |
+| Birch Log          | 80%           | Stripped Birch Log    | 80%           |
+| Birch Wood         | 80%           | Birch Sapling         | 80%           |
+| Jungle Log         | 80%           | Stripped Jungle Log   | 80%           |
+| Jungle Wood        | 80%           | Jungle Sapling        | 80%           |
+| Acacia Log         | 80%           | Stripped Acacia Log   | 80%           |
+| Acacia Wood        | 80%           | Acacia Sapling        | 80%           |
+| Dark Oak Log       | 80%           | Stripped Dark Oak Log | 80%           |
+| Dark Oak Wood      | 80%           | Dark Oak Sapling      | 80%           |
+| Cherry Log         | 80%           | Stripped Cherry Log   | 80%           |
+| Cherry Wood        | 80%           | Cherry Sapling        | 80%           |
+| Mangrove Log       | 80%           | Stripped Mangrove Log | 80%           |
+| Mangrove Wood      | 80%           | Mangrove Roots        | 80%           |
+| Mangrove Propagule | 80%           | Charcoal              | 80%           |
+| Coal               | 250%          | Coal Block            | 250%          |
 
 ## 🛠️ Custom Mechanics
 ### Minecarts
