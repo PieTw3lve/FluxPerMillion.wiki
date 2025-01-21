@@ -61,7 +61,7 @@ This table lists the emission rates for various materials when used as fuel in a
 </details>
 <details>
 <summary> Respiration Mask EX </summary>
-<h5> A sturdy mask that will grant immunity to all environmental effects. </h5>
+<h5> A sturdy mask that will grant immunity to all environmental effects, consuming redstone to recharge durability. </h5>
 <p> <img src="https://github.com/PieTw3lve/FluxPerMillion/blob/main/docs/img/fpm/respiration_mask_ex_recipe.png" width="250"> </p>
 </details>
 
