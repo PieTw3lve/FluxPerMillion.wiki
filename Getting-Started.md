@@ -15,7 +15,7 @@
 # FluxPerMillion Configuration File
 
 debug:
-  version: 1.1.2 # Do not modify this value.
+  version: 1.1.3 # Do not modify this value.
   language: 'en'
   messages: false
   tree_feller: false
@@ -51,9 +51,12 @@ flux_meter:
 flux_points:
   # Set action value to 0 to disable them.
   block_burn: 2.0
+  block_fertilize: -0.05
   brew_potion: 0.25 # Multiply by brew time
-  campfire_break: -0.5
-  campfire_place: 0.5
+  campfire_break: -2.0
+  campfire_place: 2.0
+  candle_lit: 0.25 # Multiply by number of candles
+  candle_unlit: -0.25 # Multiply by number of candles
   coal_break: 0.25
   compost_complete: -2.0
   crop_growth: -0.25
@@ -62,12 +65,16 @@ flux_points:
   entity_preserve: -8.0
   explosion: 3.0
   firework_launch: 0.25
-  flint_and_steel_use: 0.25
+  flint_and_steel: 0.25
+  flower_break: 0.025 # Tall flowers are doubled
+  flower_place: -0.025 # Tall flowers are doubled
   fuel_burn: 0.25 # Multiply by burn time and material weight
-  grass_growth: -0.05
-  over_fish: 0.25
+  grass_growth: -0.025
+  leaves_place: -0.05
+  leaves_break: 0.05
   minecart_boost: 0.25
   minecart_overclock: 3.0
+  over_fish: 2.0
   pollution: 0.25
   potion_throw: 0.25
   torch_break: -0.25
@@ -139,6 +146,26 @@ effects:
         identifier: 'minecraft:weakness'
         amplifier: 0
 custom_mechanics:
+  item:
+    respiration_mask:
+      # Wearing a Respiration Mask will grant immunity to all environmental effects.
+      enabled: true
+      # The item used for the mask.
+      material: 'GLASS'
+      # Durability will decrease by 1 every 1 second while wearing the mask.
+      durability: 900
+    respiration_mask_ex:
+      # Wearing a Respiration Mask will grant immunity to all environmental effects.
+      # It is also rechargeable by left-clicking while holding the Respiration Mask.
+      enabled: true
+      # The item used for the mask.
+      material: 'PURPLE_STAINED_GLASS'
+      # Durability will decrease by 1 every 1 second while wearing the mask.
+      durability: 3600
+      # The item required to recharge the mask.
+      consume: 'REDSTONE'
+      # How much durability is restored per item consumed.
+      durability_per_charge: 225
   minecart:
     surge_boost:
       # Right-clicking coal while in a minecart will apply a speed boost.
