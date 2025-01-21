@@ -8,8 +8,11 @@ Eco-Friendly actions reduce a player’s Flux and have a positive impact on the 
 - Growing Crops
 - Growing Trees
 - Loading Compost Bins
+- Placing Flowers
+- Placing Leaves
 - Populating Endangered Animals
 - Spreading Grass
+- Using Bone Meal
 
 ## ☢️ Polluting Actions
 Polluting actions increase a player’s Flux and have a negative impact on the environment.
@@ -17,19 +20,20 @@ Polluting actions increase a player’s Flux and have a negative impact on the e
 - Brewing Potions
 - Burning Blocks
 - Burning Fuel
-- Cutting Down Trees
+- Chopping Down Trees
 - Excessive Fishing
 - Explosions
+- Igniting Blocks
+- Igniting Candles
 - Launching Fireworks
 - Leaving Items On The Ground
-- Mining Coal
+- Mining Coal Ore
 - Overclocking Minecarts
 - Overpopulation of Animals
 - Placing Campfires
 - Placing Torches
 - Surge Boosting Minecarts
 - Throwing Splash, Lingering Potions, or Bottle o' Enchanting
-- Using Flint and Steel
 
 ## 🧱 Smelting
 This table lists the emission rates for various materials when used as fuel in a furnace. The emission represents the percentage of undesirable Flux generated compared to the base value. Lower percentages are better, as they indicate less Flux is emitted. Any item not included in the table below has a default Flux Emission value of **100%**.
